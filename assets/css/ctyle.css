@@ -26,3 +26,12 @@
     margin-right: 12px;
     text-decoration: none;
 }
+
+.site-main {
+    padding: 16px;
+}
+
+.hero {
+    padding: 16px;
+    border: 1px solid #ccc;
+}
